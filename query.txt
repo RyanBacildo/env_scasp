@@ -1,0 +1,8 @@
+% 4. --- Query ---
+
+?- q(X).
+
+% 5. --- Query Definition ---
+
+q(X) :-
+    voa(X).

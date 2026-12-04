@@ -1,0 +1,42 @@
+CONTRATO SIMPLIFICADO DE PRESTAÇÃO DE SERVIÇOS
+Contrato nº 001/2026
+
+Pelo presente instrumento fictício, as partes abaixo identificadas estabelecem as condições para a prestação de serviços de desenvolvimento de software.
+1. DAS PARTES
+CONTRATANTE: Empresa Alfa Tecnologia Ltda., CNPJ 12.345.678/0001-90, representada por João Silva.
+
+CONTRATADA: Beta Sistemas Ltda., CNPJ 98.765.432/0001-10, representada por Maria Souza.
+2. DO OBJETO
+Cláusula 1ª. A CONTRATADA deverá desenvolver um sistema de gerenciamento de estoque para a CONTRATANTE.
+
+Cláusula 2ª. O sistema deverá possuir cadastro de produtos, controle de quantidade e emissão de relatórios.
+3. DAS OBRIGAÇÕES
+Cláusula 3ª. A CONTRATADA deverá entregar o sistema até 15/12/2026.
+
+Cláusula 4ª. A CONTRATANTE deverá fornecer os requisitos necessários ao desenvolvimento.
+
+Cláusula 5ª. A CONTRATADA deverá corrigir gratuitamente os erros identificados durante os primeiros 30 dias após a entrega.
+4. DO PAGAMENTO
+Cláusula 6ª. A CONTRATANTE deverá pagar R$ 5.000,00 pela prestação dos serviços.
+
+Cláusula 7ª. O pagamento deverá ser realizado em duas parcelas iguais de R$ 2.500,00.
+
+Cláusula 8ª. A primeira parcela deverá ser paga na assinatura do contrato e a segunda na entrega do sistema.
+5. DAS PENALIDADES
+Cláusula 9ª. Caso a CONTRATADA atrase a entrega sem justificativa, deverá pagar multa de R$ 100,00 por dia de atraso.
+
+Cláusula 10ª. Caso a CONTRATANTE atrase o pagamento por mais de 10 dias, a CONTRATADA poderá suspender os serviços.
+6. DA RESCISÃO
+Cláusula 11ª. Qualquer uma das partes poderá rescindir o contrato mediante aviso prévio de 15 dias.
+
+Cláusula 12ª. Em caso de descumprimento contratual, a parte prejudicada poderá solicitar a rescisão imediata.
+7. DAS DISPOSIÇÕES FINAIS
+Cláusula 13ª. O presente contrato terá validade a partir da data de sua assinatura.
+
+Cláusula 14ª. As partes declaram estar de acordo com todas as condições estabelecidas neste documento.
+
+Local e data: São Paulo, 23 de novembro de 2026.
+
+CONTRATANTE: João Silva
+
+CONTRATADA: Maria Souza
